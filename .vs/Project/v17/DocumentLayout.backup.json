@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beanr\\source\\repos\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA0410B8-1AF6-42DE-8A58-531B74D2E78D}|Project.vcxproj|C:\\Users\\beanr\\source\\repos\\Project\\Track.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA0410B8-1AF6-42DE-8A58-531B74D2E78D}|Project.vcxproj|solutionrelative:Track.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Track.cpp",
+              "DocumentMoniker": "C:\\Users\\beanr\\source\\repos\\Project\\Track.cpp",
+              "RelativeDocumentMoniker": "Track.cpp",
+              "ToolTip": "C:\\Users\\beanr\\source\\repos\\Project\\Track.cpp",
+              "RelativeToolTip": "Track.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-19T05:51:41.888Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
